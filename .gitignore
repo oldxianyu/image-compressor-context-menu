@@ -1,0 +1,12 @@
+build/
+package/
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+*.exe
+*.zip
+*.reg
+*.log
+.DS_Store
+Thumbs.db
